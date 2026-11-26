@@ -1,0 +1,176 @@
+{
+  "url": "https://ikasbot2.tbfsb.com",
+  "comando": "npx vitest run {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml",
+  "repositorio": "https://github.com/ldme/mazmorra-react-ts.git",
+  "tareas": {
+    "react-01": {
+      "titulo": "Componentes y props",
+      "tests": [
+        "tests/react-01/componentes.test.jsx"
+      ],
+      "codigo": [
+        "src/componentes/HeroCard.tsx",
+        "src/componentes/Panel.tsx",
+        "src/componentes/Stat.tsx"
+      ]
+    },
+    "react-01-ts": {
+      "titulo": "Bonus TypeScript de react-01",
+      "tests": [
+        "tests/react-01-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/heroe.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    },
+    "react-02": {
+      "titulo": "Eventos y estado",
+      "tests": [
+        "tests/react-02/combate.test.jsx"
+      ],
+      "codigo": [
+        "src/componentes/BotonAccion.tsx",
+        "src/componentes/Combate.tsx"
+      ]
+    },
+    "react-02-ts": {
+      "titulo": "Bonus TypeScript de react-02",
+      "tests": [
+        "tests/react-02-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/combate.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    },
+    "react-03": {
+      "titulo": "Listas y subir el estado",
+      "tests": [
+        "tests/react-03/inventario.test.jsx"
+      ],
+      "codigo": [
+        "src/componentes/Inventario.tsx",
+        "src/componentes/Mochila.tsx",
+        "src/componentes/ObjetoItem.tsx"
+      ]
+    },
+    "react-03-ts": {
+      "titulo": "Bonus TypeScript de react-03",
+      "tests": [
+        "tests/react-03-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/objetos.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    },
+    "react-04": {
+      "titulo": "Formularios",
+      "tests": [
+        "tests/react-04/crear-heroe.test.jsx"
+      ],
+      "codigo": [
+        "src/componentes/CrearHeroe.tsx"
+      ]
+    },
+    "react-04-ts": {
+      "titulo": "Bonus TypeScript de react-04",
+      "tests": [
+        "tests/react-04-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/formulario.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    },
+    "react-05": {
+      "titulo": "Efectos y peticiones a APIs",
+      "tests": [
+        "tests/react-05/efectos.test.jsx"
+      ],
+      "codigo": [
+        "src/componentes/Bestiario.tsx",
+        "src/componentes/Diario.tsx",
+        "src/componentes/Taberna.tsx"
+      ]
+    },
+    "react-05-ts": {
+      "titulo": "Bonus TypeScript de react-05",
+      "tests": [
+        "tests/react-05-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/api.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    },
+    "react-06": {
+      "titulo": "React Router",
+      "tests": [
+        "tests/react-06/rutas.test.jsx"
+      ],
+      "codigo": [
+        "src/paginas/FichaMonstruo.tsx",
+        "src/paginas/Layout.tsx",
+        "src/paginas/PaginaBestiario.tsx",
+        "src/rutas.tsx"
+      ]
+    },
+    "react-06-ts": {
+      "titulo": "Bonus TypeScript de react-06",
+      "tests": [
+        "tests/react-06-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/rutas.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    },
+    "react-07": {
+      "titulo": "Context, useReducer, useRef y hooks propios",
+      "tests": [
+        "tests/react-07/estado-compartido.test.jsx"
+      ],
+      "codigo": [
+        "src/componentes/Monedero.tsx",
+        "src/componentes/Tienda.tsx",
+        "src/contexto/MonederoProvider.tsx",
+        "src/hooks/useLocalStorage.ts",
+        "src/hooks/useMonedero.ts",
+        "src/logica/monedero.ts"
+      ]
+    },
+    "react-07-ts": {
+      "titulo": "Bonus TypeScript de react-07",
+      "tests": [
+        "tests/react-07-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/monedero.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    },
+    "react-08": {
+      "titulo": "Actions de React 19",
+      "tests": [
+        "tests/react-08/actions.test.jsx"
+      ],
+      "codigo": [
+        "src/componentes/BotonEnviar.tsx",
+        "src/componentes/Inscripcion.tsx",
+        "src/componentes/Rumores.tsx"
+      ]
+    },
+    "react-08-ts": {
+      "titulo": "Bonus TypeScript de react-08",
+      "tests": [
+        "tests/react-08-ts/tipos.test-d.ts"
+      ],
+      "codigo": [
+        "src/tipos/gremio.ts"
+      ],
+      "comando": "npx vitest run --typecheck.only {tests} --reporter=default --reporter=junit --outputFile.junit=junit.xml"
+    }
+  }
+}
